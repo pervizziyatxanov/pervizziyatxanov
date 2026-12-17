@@ -1,4 +1,4 @@
-# Perviz Ziyatxanov
+# Parviz Ziyatkhanov
 **Data Analyst | Business Intelligence & Reporting**
 
 I'm a data analyst interested in the intersection of business, statistics and technology. My work focuses on understanding business performance, identifying patterns and translating analytical findings into practical recommendations.
